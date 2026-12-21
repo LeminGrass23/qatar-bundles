@@ -1,2 +1,3 @@
-# qatar-bundles
-Qatar Mobile Bundles and Offers: All Guides
+# Qatar Mobile Bundles and Offers: All Guides
+
+Independent guides: https://LeminGrass23.github.io/qatar-bundles/
